@@ -1,5 +1,5 @@
 # TinyGamba
-This project serves as an allegory for the inherent risks of gambling, emphasizing how effortlessly individuals can descend a slippery slope of chance and compulsion through the personification and of these hazards in this playful, gamified form, combining a slot machine with a foam dart launcher and a face tracking gimbal.
+This project serves as an allegory for the inherent risks of gambling, emphasizing how effortlessly individuals can descend a slippery slope of chance and compulsion through the personification and of these hazards in this gamified form.
 ![Physical build](images/turret_photo.jpg)
 
 ![System Architecture](images/architecture_diagram.png)
